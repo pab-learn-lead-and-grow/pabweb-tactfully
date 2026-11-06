@@ -1254,7 +1254,7 @@ const topicsData = {
             <p className="text-gray-700 text-[12px] md:text-2xl mb-2 leading-tight">
               For the complete eligibility requirements, including educational qualifications, minimum marks, and other admission conditions, read our detailed guide to 
               <Link
-                  href="https://radhyaeducationacademy.com/amity-online-mba-eligibility-criteria/"
+                  href="https://radhyaeducationacademy.com/blogs/amity-online-mba-eligibility-criteria/"
                   target="_blank"
                   className="text-inherit italic underline hover:text-[#270652]"
                 >
