@@ -163,7 +163,6 @@ export default async function sitemap() {
 
     return {
       url: path === "/" ? `${baseUrl}/` : `${baseUrl}${path}/`,
-      lastModified: new Date(),
       changeFrequency: isProgramOrUniversity ? "weekly" : "monthly",
       priority: path === "/" ? 1 : isProgramOrUniversity ? 0.9 : 0.7,
     };

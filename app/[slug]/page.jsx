@@ -99,7 +99,14 @@ export async function generateMetadata({ params }) {
       url: `${siteUrl}/${page.slug}/`,
       siteName: "Radhya Education Academy",
       type: "website",
-      ...(imageUrl && { images: [{ url: imageUrl }] }),
+      images: [{ url: imageUrl || `${siteUrl}/radhyaLogo.png` }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: page.meta_title || page.title,
+      description: page.meta_description,
+      images: [imageUrl || `${siteUrl}/radhyaLogo.png`],
+      creator: "@radhyaeducation",
     },
     ...(pageSchema && {
       other: {

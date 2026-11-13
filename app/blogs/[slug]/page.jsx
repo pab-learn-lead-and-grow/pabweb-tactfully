@@ -34,6 +34,13 @@ export async function generateMetadata({ params }) {
       type: "article",
       images: imageUrl ? [{ url: imageUrl }] : [],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: article.metaTitle?.trim() || article.title,
+      description: article.metaDescription?.trim() || article.excerpt,
+      images: [imageUrl],
+      creator: "@radhyaeducation",
+    },
     other: {
       "schema-article": JSON.stringify(articleSchema),
     },

@@ -223,7 +223,14 @@ export async function generateMetadata({ params }) {
         url: `${siteUrl}/news/${slug}/`,
         siteName: "Radhya Education Academy",
         type: "article",
-        images: imageUrl ? [{ url: imageUrl }] : [],
+        images: [{ url: imageUrl || `${siteUrl}/radhyaLogo.png` }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: article.title,
+        description: article.excerpt,
+        images: [imageUrl || `${siteUrl}/radhyaLogo.png`],
+        creator: "@radhyaeducation",
       },
       other: {
         "schema-article": JSON.stringify(articleSchema),

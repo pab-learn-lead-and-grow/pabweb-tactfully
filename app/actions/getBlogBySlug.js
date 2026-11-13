@@ -19,13 +19,13 @@ const supabaseServer = supabaseUrl && supabaseServiceKey
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://radhyaeducationacademy.com";
 
 function getImageUrl(path) {
-  if (!path) return "/help.png";
+  if (!path) return "/Help.png";
   const cleanPath = String(path).trim();
   if (cleanPath.startsWith("http")) return cleanPath;
   if (cleanPath.includes("supabase.co")) return cleanPath;
-  if (!supabaseServer) return "/help.png";
+  if (!supabaseServer) return "/Help.png";
   const { data } = supabaseServer.storage.from("Blogs").getPublicUrl(cleanPath);
-  return data?.publicUrl || "/help.png";
+  return data?.publicUrl || "/Help.png";
 }
 
 const timeAgo = (dateString) => {
