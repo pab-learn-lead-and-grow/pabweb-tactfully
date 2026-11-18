@@ -350,7 +350,7 @@ export default function Page() {
       logo: Star,
       heading: "Accredited",
       subheading:
-        "Amity’s MBA is approved by the University Grants Commission (UGC) and recognised as a valid postgraduate degree - giving you credentials that are widely accepted by employers across India and abroad.",
+        "Amity’s BA is approved by the University Grants Commission (UGC) and recognised as a valid postgraduate degree - giving you credentials that are widely accepted by employers across India and abroad.",
     },
     {
       logo: BookOpenCheck,

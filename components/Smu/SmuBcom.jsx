@@ -181,7 +181,7 @@ export default function Page() {
     },
     {
       q: "Can I complete the degree at my own pace?",
-      a: "Yes. While the standard duration is 3 years, the online format typically allows flexibility in completion.",
+      a: "Yes. While the standard duration is 3 years, the online format typically allows flexibility in completion.",
     },
   ];
 
@@ -680,12 +680,6 @@ export default function Page() {
             </h4>
             <ul className="text-black text-[12px] px-5 list-disc md:text-2xl xl:text-[32px] mb-2 md:mb-5 leading-tight">
               <li>
-                Candidates must have completed 10+2 / intermediate / senior
-                secondary from a recognized board or an equivalent qualification
-                as recognized by the Association of Indian Universities in any
-                discipline.
-              </li>
-              <li>
                 Candidates who have completed 10+2 education outside India must
                 produce a certificate of equivalence issued by the Association
                 of Indian Universities. Candidates who have completed 10+2
@@ -719,9 +713,9 @@ export default function Page() {
 
       <section className="w-full px-4 md:px-10 lg:px-20 py-10 font-sans relative">
         {/* Faded Background Heading */}
-        <h2 className="absolute top-6 left-1/2 -translate-x-1/2 text-[30px] md:text-[60px] lg:text-[64px] text-[#270652]/10 opacity-90 select-none tracking-tight whitespace-nowrap">
+        <p className="absolute top-6 left-1/2 -translate-x-1/2 text-[30px] md:text-[60px] lg:text-[64px] text-[#270652]/10 opacity-90 select-none tracking-tight whitespace-nowrap">
           EXAMINATION PROCESS
-        </h2>
+        </p>
 
         <div className="max-w-6xl mx-auto relative">
           {/* Main Animated Heading */}
@@ -1274,7 +1268,7 @@ export default function Page() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-center text-black text-[18px] md:text-[20px] max-w-2xl mx-auto md:mb-12"
             >
-              Gain practical, job-ready skills through diploma programs designed
+              Gain practical, job-ready skills through Online BBA programs designed
               to help you grasp industry fundamentals and begin your career with
               confidence.
             </MotionWrapper>
@@ -1316,7 +1310,7 @@ export default function Page() {
                 {[
                   "Cost Accountant",
                   "Financial Auditor",
-                  "Entrepreneurship",
+                  "Tax Consultant",
                   "Investment Banker",
                   "Financial Planner",
                 ].map((role, index) => (
@@ -1446,7 +1440,7 @@ export default function Page() {
         <div className="w-full overflow-hidden">
           {/* HEADER ROW */}
           <div className=" max-w-5xl flex items-center justify-center bg-[#D68E0E]/10 text-[#D68E0E] font-semibold text-center m-auto px-10 lg:px-30 gap-10 lg:gap-25 py-8 text-[14px] md:text-[24px] rounded-xl">
-            <p>ADMISSION CLOSING SOON FOR JULY 2026 SESSION</p>
+            <p>ADMISSION OPEN FOR JANUARY 2027 SESSION</p>
           </div>
         </div>
       </section>

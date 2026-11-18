@@ -115,9 +115,9 @@ export default function BlogContent({
             
             {/* LEFT CONTENT */}
             <div className="lg:col-span-8 mt-15 min-w-0">
-        <h2 className="text-3xl lg:text-4xl font-bold text-[#3C087E] mb-4">
+        <p className="text-3xl lg:text-4xl font-bold text-[#3C087E] mb-4">
           {article.title}
-        </h2>
+        </p>
 
         <div className="flex items-center text-sm text-[#3C087E] gap-4 mb-2">
           {categoryData && (

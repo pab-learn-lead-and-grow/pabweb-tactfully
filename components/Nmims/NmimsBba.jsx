@@ -288,7 +288,7 @@ export default function Page() {
     },
     {
       q: "What specialisations are offered in the Online BBA?",
-      a: "Students can explore various domains such as marketing, finance, human resources, business analytics, and operations—depending on the curriculum structure.",
+      a: "Students can explore various domains such as marketing, finance and business analytics - depending on the curriculum structure.",
     },
     {
       q: "Are there any live classes in the Online BBA?",
@@ -745,7 +745,7 @@ export default function Page() {
             viewport={{ once: true }}
             className="text-left text-black text-lg md:text-xl max-w-3xl mx-auto leading-relaxed mb-16"
           >
-            The NMIMS Online MBA follows a structured and transparent
+            The NMIMS Online BBA follows a structured and transparent
             examination process designed to evaluate learners through continuous
             assessments and end-term evaluations.
           </MotionWrapper>
