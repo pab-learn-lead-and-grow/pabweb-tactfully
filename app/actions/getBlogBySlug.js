@@ -159,6 +159,27 @@ const getBlogBySlug = cache(async (slug) => {
       }
     }
 
+    // Fallback: if the post has no same-category siblings, link it to the
+    // latest published posts so it is never an internal-linking dead end.
+    if (relatedBlogs.length === 0) {
+      const { data: fallbackData } = await supabaseServer
+        .from("blogs")
+        .select("blogs_id, title, slug, published_at, primary_category_id, image_url")
+        .eq("is_published", true)
+        .neq("blogs_id", article.blogs_id)
+        .order("published_at", { ascending: false })
+        .limit(6);
+
+      relatedBlogs = (fallbackData || []).map((item) => ({
+        ...item,
+        slug: item.slug?.trim() || "",
+        title: item.title?.trim() || "",
+        image_url: getImageUrl(item.image_url),
+        categoryName: "",
+        formattedDate: timeAgo(item.published_at),
+      }));
+    }
+
     const imageUrl = getImageUrl(article.image_url);
     const articleSchema = buildBlogSchema(article, imageUrl);
     const faqs = extractFAQFromMarkdown(article.content);
