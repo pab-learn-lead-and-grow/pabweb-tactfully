@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 export const metadata = {
   metadataBase: new URL(siteUrl),
 
-   title: "Amity University Online BAJMC Fees & Admission 2026",
+   title: "Amity University Online BAJMC Fees & Admission 2027",
 
   description:
     "Amity Online BAJMC is a UGC-approved journalism and mass communication degree offering flexible online learning, practical media curriculum, and career opportunities in journalism and communication.",

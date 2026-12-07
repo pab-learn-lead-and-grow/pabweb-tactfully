@@ -1318,7 +1318,7 @@ const semSuffix = {
                <div className="w-full overflow-hidden">
                  {/* HEADER ROW */}
                  <div className=" max-w-5xl flex items-center justify-center bg-[#D68E0E]/10 text-[#D68E0E] font-semibold text-center m-auto px-10 lg:px-30 py-8 text-[16px] md:text-[24px] rounded-xl">
-                   <p>ADMISSION OPEN FOR JULY 26 SESSION</p>
+                   <p>ADMISSION OPEN FOR JANUARY 2027 SESSION</p>
                  </div>
                </div>
              </section>

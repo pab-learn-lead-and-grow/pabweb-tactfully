@@ -461,7 +461,7 @@ export default function Page() {
            
                        <p className="text-black leading-relaxed text-xs lg:text-[18px] mb-10">
                         JAIN Online, a division of the NAAC A++ accredited JAIN (Deemed-to-be University), offers UGC-entitled online degree programs designed to equip learners with modern knowledge and industry-ready skills. Our goal is to help individuals confidently shape and advance their professional journeys.<br />
-      With more than three decades of academic excellence and cutting-edge, technology-driven learning systems, we focus on both academic achievement and personal growth to ensure holistic development. Supported by experienced faculty and digital learning experts, our flexible online platform allows learners to study anytime, anywhere, and at their own pace.
+      With more than three decades of academic excellence and cutting-edge, technology-driven learning systems, JAIN online focusses on both academic achievement and personal growth to ensure holistic development. Supported by experienced faculty and digital learning experts, our flexible online platform allows learners to study anytime, anywhere, and at their own pace.
                        </p>
                      </div>
            
@@ -830,7 +830,7 @@ export default function Page() {
           <div className="flex flex-col lg:flex-row justify-center items-center gap-10">
             {/* LEFT SIDE TEXT */}
             <div className="w-full lg:w-[45%] text-left flex flex-col justify-center">
-              <h2 className="text-[#270652] text-[42px] md:text-[52px] lg:text-[64px] font-bold leading-[110%] mb-4 md:mb-10">
+              <h2 className="text-[#270652] text-[42px] md:text-[52px] lg:text-[56px] font-bold leading-[110%] mb-4 md:mb-10">
                 Fees Structure for JAIN Online BCOM
               </h2>
 
@@ -1293,7 +1293,7 @@ export default function Page() {
         <div className="w-full overflow-hidden">
           {/* HEADER ROW */}
           <div className=" max-w-5xl flex items-center justify-center bg-[#D68E0E]/10 text-[#D68E0E] font-semibold text-center m-auto px-10 lg:px-30 py-8 text-[14px] md:text-[24px] rounded-xl">
-            <p>ADMISSION OPEN FOR JULY 2026 SESSION</p>
+            <p>ADMISSION OPEN FOR JANUARY 2027 SESSION</p>
           </div>
         </div>
       </section>

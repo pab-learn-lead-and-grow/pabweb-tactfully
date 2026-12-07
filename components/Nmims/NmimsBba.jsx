@@ -35,6 +35,7 @@ import SnapshotSection from "../NmimsSection/SnapshotSection";
 import MotionWrapper from "../Radhya/MotionWrapper";
 import UnivCourses from "../Radhya/UnivCourses";
 import SpecializationSection from "../Programs/SpecializationSection";
+import Link from "next/link";
 
 export default function Page() {
   const steps = [
@@ -291,20 +292,12 @@ export default function Page() {
       a: "Students can explore various domains such as marketing, finance and business analytics - depending on the curriculum structure.",
     },
     {
-      q: "Are there any live classes in the Online BBA?",
-      a: "Yes. Students get access to a mix of live interactive lectures and recorded sessions, enabling them to learn at their own pace while staying connected with faculty.",
-    },
-    {
       q: "Does NMIMS provide placement assistance forthe Online BBA students?",
       a: "Yes. Students benefit from resume-building support, career counselling, interview preparation, job portal access, and guidance to improve employability.",
     },
     {
       q: "What career opportunities are available after completing Online BBA?",
       a: "Graduates can pursue roles such as Marketing Executive, HR Coordinator, Financial Analyst, Business Development Associate, Operations Assistant, Data Support Analyst, and more.",
-    },
-    {
-      q: "Is there an examination process for the Online BBA?",
-      a: "Yes. Students undergo continuous evaluation through quizzes, assignments, and end-term exams, which follow a structured and transparent examination process.",
     },
     {
       q: "Can Online BBA graduates pursue further studies like an MBA?",
@@ -461,7 +454,7 @@ export default function Page() {
               viewport={{ once: true }}
               className="text-white text-[20px] md:text-4xl lg:text-5xl xl:text-[56px] font-sans font-bold mt-1 leading-tight"
             >
-              NMIMS Online BBA : Fees, Eligibility & Admission Dates 2026
+              NMIMS Online BBA : Fees, Eligibility & Admission Dates 2027
             </MotionWrapper>
 
             <MotionWrapper
@@ -640,7 +633,7 @@ export default function Page() {
       <WhyChooseUs title="Why Choose NMIMS Online BBA" cards={whyCards} />
 
       <SpecializationSection
-        title="Specializations & Electives"
+        title="BBA Specializations & Electives"
         description={[
           "NMIMS Online BBA offers foundational and industry-relevant specialisations designed to build strong business fundamentals and early career readiness. Students can explore key domains like finance, marketing, HR, and analytics while developing practical skills, business understanding, and decision-making abilities essential for future career growth or higher education like MBA.",
         ]}
@@ -686,7 +679,7 @@ export default function Page() {
               viewport={{ once: true }}
               className="text-black  text-[20px] md:text-3xl font-medium leading-relaxed md:w-3/5"
             >
-              HSC (10+2) in any discipline from a recognized board with minimum
+              NMIMS Online BBA requires one to complete their HSC (10+2) in any discipline from a recognized board with minimum
               50%(45% for SC/ST/OBC/PwD).
             </MotionWrapper>
 
@@ -712,8 +705,8 @@ export default function Page() {
       </section>
 
       <LearningApproach
-        title="Learning Approach"
-        subtitle="Get a work-life-study balance with this program designed for working professionals delivered via latest learning management systems."
+        title="Online BBA Learning Approach"
+        subtitle="Get a work-life-study balance with this NMIMS Online BBA program designed for working professionals delivered via latest learning management systems."
         cards={learningCards}
         ctaText="Ready to Learn ? Click Here"
       />
@@ -864,7 +857,7 @@ export default function Page() {
           <div className="flex flex-col lg:flex-row justify-center items-center gap-10">
             {/* LEFT SIDE TEXT */}
             <div className="w-full lg:w-[45%] text-center lg:text-left flex flex-col justify-center">
-              <h2 className="text-[#270652] text-[42px] md:text-[52px] lg:text-[64px] font-bold leading-[110%] mb-4">
+              <h2 className="text-[#270652] text-[42px] md:text-[52px] lg:text-[56px] font-bold leading-[110%] mb-4">
                 Fees Structure for NMIMS Online BBA
               </h2>
 
@@ -1219,7 +1212,15 @@ export default function Page() {
             >
               This program gives you the foundation to dive into all major
               aspects of Business Administration and unlock exciting career
-              opportunities in diverse business functions.
+              opportunities in diverse business functions. You can also explore how
+              {" "} <Link
+                href="https://radhyaeducationacademy.com/blogs/how-online-bba-builds-entrepreneurs/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#3C087E] font-bold hover:underline"
+              >
+               Online BBA builds entrepreneurs
+              </Link>{" "} for more insights.
             </MotionWrapper>
 
             {/* Content Section */}

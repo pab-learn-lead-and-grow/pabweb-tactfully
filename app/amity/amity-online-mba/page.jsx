@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 export const metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "Amity Online MBA 2026: Fees, Eligibility & Syllabus",
+  title: "Amity Online MBA 2027: Fees, Eligibility & Syllabus",
 
   description:
     "Explore the Amity Online MBA programme, including eligibility, syllabus, specialisations, admission process, learning format and current fee details.",

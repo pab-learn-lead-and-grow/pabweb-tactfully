@@ -6,7 +6,7 @@ const siteUrl =
 export const dynamic = "force-static";
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Amity University Online BCom IFAC Fees & Admission 2026",
+  title: "Amity University Online BCom IFAC Fees & Admission 2027",
   
 
   description:

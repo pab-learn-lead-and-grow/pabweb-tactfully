@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 export const metadata = {
   metadataBase: new URL(siteUrl),
 
-   title: "Amity University Online BA Fees & Admission 2026",
+   title: "Amity University Online BA Fees & Admission 2027",
 
   description:
     "Amity Online BA is a UGC-approved undergraduate arts degree offering flexible online learning, industry-focused curriculum, and academic support for career development.",

@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 export const metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "Amity University Online Courses | UGC-Approved UG & PG Programs",
+  title: "Amity University Online Courses | UGC-Approved UG and PG Programs",
 
   description:
     "Explore Amity University Online courses including MBA, BBA, BCA and other UGC-approved UG & PG degree programs with flexible online learning.",

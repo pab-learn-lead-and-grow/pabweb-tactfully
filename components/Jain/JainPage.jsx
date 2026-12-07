@@ -371,7 +371,7 @@ With more than three decades of academic excellence and cutting-edge, technology
         title="Your Path to Enrollment"
         subtitle="Here's how."
         steps={steps}
-        defaultOpen={2} // Step 3 open by default
+        defaultOpen={2}
       />
 
    

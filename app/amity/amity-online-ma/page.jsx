@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 export const metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "Amity University Online MA Fees & Admission 2026",
+  title: "Amity University Online MA Fees & Admission 2027",
 
   description:
     "Explore Amity University Online MA program with specializations in humanities and social sciences, flexible postgraduate learning, placement support, and UGC-entitled online education.",

@@ -9,10 +9,10 @@ const siteUrl =
 export const metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "NMIMS Online BBA 2026: Fees, Admission & Specializations",
+  title: "NMIMS Online BBA 2026: Fees, Eligibility & Specializations",
 
   description:
-    "NMIMS Online BBA from SVKM's Narsee Monjee Institute of Management Studies offers a UGC-approved business administration degree with flexible online learning, industry-relevant curriculum, and career support for students.",
+    "NMIMS Online BBA from SVKM's NCDOE offers a UGC-approved business administration degree with flexible online learning, industry-relevant curriculum, and career support for students.",
 
   alternates: {
     canonical: `${siteUrl}/nmims/nmims-mumbai-online-bba/`,
@@ -20,6 +20,7 @@ export const metadata = {
 
   keywords: [
     "NMIMS Online BBA",
+    "NMIMS Online BBA 2027",
     "NMIMS distance BBA",
     "NMIMS online BBA program",
     "NMIMS management programs",

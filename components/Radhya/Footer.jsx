@@ -220,7 +220,7 @@ export default async function Footer() {
                 {
                   src: "/social/fb.webp",
                   alt: "Facebook",
-                  href: "https://www.facebook.com/radhyaeducationacademy",
+                  href: "https://www.facebook.com/",
                 },
               ].map((icon, i) => (
                 <a
