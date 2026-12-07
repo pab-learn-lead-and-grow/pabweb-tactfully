@@ -361,7 +361,7 @@ const topicsData = {
                     viewport={{ once: true }}
                     className="text-white text-[20px] md:text-4xl lg:text-5xl xl:text-[56px] font-sans font-bold mt-1 leading-tight"
                   >
-                    AMITY Online BCOM Hons : Fees, Eligibility & Admission Dates 2026.
+                    AMITY Online BCOM Hons : Fees, Eligibility & Admission Dates 2027.
                   </MotionWrapper>
       
                   <MotionWrapper

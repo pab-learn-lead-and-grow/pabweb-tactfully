@@ -332,7 +332,7 @@ export default function Page() {
                    viewport={{ once: true }}
                    className="text-white text-[20px] md:text-4xl lg:text-5xl xl:text-[64px] font-sans font-bold mt-1 leading-tight"
                  >
-                  AMITY Online MA-JMC : Fees, Eligibility & Admission Dates 2026
+                  AMITY Online MA-JMC : Fees, Eligibility & Admission Dates 2027
                  </MotionWrapper>
      
                  <MotionWrapper

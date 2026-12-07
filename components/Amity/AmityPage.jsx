@@ -190,7 +190,7 @@ export default function Page() {
        
        {/* LEFT - 60% */}
        <h1 className="lg:col-span-3 text-3xl md:text-4xl lg:text-[44px] font-bold leading-tight bg-linear-to-r from-[#0E385F] to-[#F9BD04]  bg-clip-text text-transparent">
-         AMITY University Online Courses 2026: Fees, Admission, MBA, BBA & Review
+         AMITY University Online Courses 2027: Fees, Admission, MBA, BBA & Review
        </h1>
      
        {/* RIGHT - 40% */}

@@ -902,7 +902,7 @@ const topicsData = {
                       viewport={{ once: true }}
                       className="text-white text-[20px] md:text-4xl lg:text-5xl xl:text-[56px] font-sans font-bold mt-1 leading-tight"
                     >
-                     Amity Online MBA 2026: Fees, Eligibility, Syllabus & Admission
+                     Amity Online MBA 2027: Fees, Eligibility, Syllabus & Admission
                     </MotionWrapper>
         
                     <MotionWrapper
