@@ -14,6 +14,7 @@ import MotionWrapper from "../Radhya/MotionWrapper";
 import HideOnSection from "../NmimsSection/HideOnSection";
 import ContactNmims from "../Nmims/ContactNmims";
 import CounsellingModal from "../Radhya/CounsellingModal";
+import SummarizeWithAI from "../Radhya/SummarizeWithAI";
 import { Download } from "lucide-react";
 
 function BlogCTA({ onOpen }) {
@@ -129,7 +130,15 @@ export default function BlogContent({
             </>
           )}
           <span>{clientDate}</span>
-        </div>
+        </div> 
+
+        <SummarizeWithAI
+          title={article.title}
+          content={article.content}
+          label="blog post"
+        />
+
+       
 
         {imageUrl && (
           <div className="relative w-full aspect-video rounded-xl overflow-hidden mb-10">
@@ -143,6 +152,10 @@ export default function BlogContent({
             />
           </div>
         )}
+
+         
+
+       
 
         <div className="prose prose-lg max-w-none text-gray-800">
           <ReactMarkdown

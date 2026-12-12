@@ -101,7 +101,9 @@ export default function RootLayout({ children }) {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-PJYRD1BLTD');
+            gtag('config', 'G-PJYRD1BLTD', {
+  debug_mode: window.location.hostname === "localhost",
+});
           `}
         </Script>
         <Script
@@ -153,24 +155,75 @@ export default function RootLayout({ children }) {
           />
         </noscript>
         {/* End Meta Pixel Code */}
-         <Script id="tawk-to-chat" strategy="afterInteractive">
-          {`
-            var Tawk_API = window.Tawk_API || {};
-            var Tawk_LoadStart = new Date();
+        
+<Script id="tawk-to-chat" strategy="afterInteractive">
+  {`
+    window.Tawk_API = window.Tawk_API || {};
+    window.Tawk_LoadStart = new Date();
 
-            (function () {
-              var s1 = document.createElement("script");
-              var s0 = document.getElementsByTagName("script")[0];
+    // Send custom tawk.to events to Google Analytics 4
+    window.trackTawkEvent = function(eventName, extraParams) {
+      if (typeof window.gtag !== "function") {
+        console.warn("GA4 gtag is not available:", eventName);
+        return;
+      }
 
-              s1.async = true;
-              s1.src = "https://embed.tawk.to/6ae1e6071de17b347450ba92/1k616l43a";
-              s1.charset = "UTF-8";
-              s1.setAttribute("crossorigin", "*");
+      window.gtag("event", eventName, {
+        event_category: "tawk_chat",
+        page_location: window.location.href,
+        page_title: document.title,
+        page_path: window.location.pathname,
+        ...extraParams
+      });
 
-              s0.parentNode.insertBefore(s1, s0);
-            })();
-          `}
-        </Script>
+      console.log("[GA4 Tawk Event]", eventName);
+    };
+
+    // 1. Widget successfully loaded
+    window.Tawk_API.onLoad = function() {
+      window.trackTawkEvent("tawk_widget_loaded");
+    };
+
+    // 2. Visitor opens the chat window
+    window.Tawk_API.onChatMaximized = function() {
+      window.trackTawkEvent("tawk_chat_opened");
+    };
+
+    // 3. Chat widget starts
+    window.Tawk_API.onChatStarted = function() {
+      window.trackTawkEvent("tawk_chat_started");
+    };
+
+    // 4. Visitor submits pre-chat details
+    window.Tawk_API.onPrechatSubmit = function(data) {
+      window.trackTawkEvent("tawk_prechat_submitted");
+    };
+
+    // 5. Visitor sends a message
+    window.Tawk_API.onChatMessageVisitor = function(message) {
+      window.trackTawkEvent("tawk_message_sent");
+    };
+
+    // 6. Chat ends
+    window.Tawk_API.onChatEnded = function() {
+      window.trackTawkEvent("tawk_chat_ended");
+    };
+
+    // Load the original tawk.to widget
+    (function () {
+      var s1 = document.createElement("script");
+      var s0 = document.getElementsByTagName("script")[0];
+
+      s1.async = true;
+      s1.src = "https://embed.tawk.to/6ae1e6071de17b347450ba92/1k616l43a";
+      s1.charset = "UTF-8";
+      s1.setAttribute("crossorigin", "*");
+
+      s0.parentNode.insertBefore(s1, s0);
+    })();
+  `}
+</Script>
+
       </head>
      <body className={`${inter.className} scrollbar-hide`}>
         <Navbar />
